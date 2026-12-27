@@ -1,0 +1,2 @@
+// Written by tools/build.mjs from src/things.mjs.
+(globalThis.PAEIS = globalThis.PAEIS || {}).things = [{"id":"servers","short":"Servers","thing":"db-primary","kind":"Linux server","readings":[["disk","Disk used","%",80,90,62,0.4,0,3],["memory","Memory available","MB",1000,100,4000,140,0,2],["inodes","Inodes used","%",80,95,30,0.4,0,1],["sectors","Reallocated sectors","",1,10,0,0,0,2],["cpu","CPU temperature","°C",75,90,56,1.6,0,1]],"fail":{"key":"disk","hours":72,"cause":"Old logs are never deleted","fix":"Logs cleaned up"}}];

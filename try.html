@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Try PAEIS in your browser</title>
+<meta name="description" content="Pick a freezer, a server, a truck or seven other things. Turn its readings, or let it wear out, and see the score, the reading to blame and the warning.">
+<meta name="theme-color" content="#050609">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Try PAEIS in your browser">
+<meta property="og:description" content="Pick a freezer, a server, a truck or seven other things. Turn its readings, or let it wear out, and see the score, the reading to blame and the warning.">
+<meta property="og:image" content="https://hirakhanji.github.io/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ten miniature things to monitor, each in a ring of light. One ring is red.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://hirakhanji.github.io/try.html">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<noscript><link rel="stylesheet" href="css/nojs.css"></noscript>
+<script src="js/site.js" defer></script>
+<script src="js/score.js" defer></script>
+<script src="js/trend.js" defer></script>
+<script src="js/sim.js" defer></script>
+<script src="js/things.js" defer></script>
+<script src="js/relight.js" defer></script>
+<script src="js/try.js" defer></script>
+</head>
+<body>
+<a class="skip btn" href="#main">Skip to content</a>
+<header class="top dark">
+  <div class="w bar">
+    <a class="brand" href="index.html" aria-label="PAEIS, home"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M17.900 5.170A11 11 0 1 0 26.830 14.100" stroke="currentColor" stroke-width="4.600" stroke-linecap="round"/><circle cx="24.600" cy="7.400" r="3.700" fill="#ff2f62"/></svg>PAEIS</a>
+    <button class="burger" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" aria-hidden="true"><path d="M3.500 8h17M3.500 16h17"/></svg></button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="product.html">Product</a>
+      <details><summary>What you can watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" aria-hidden="true"><path d="M1.500 3.300 5 6.800l3.500-3.500"/></svg></summary>
+        <div class="menu"><div class="w"><ul>
+          <li><a href="watch/cold.html"><img src="img/thing-cold-small.webp" alt="" width="320" height="200" loading="lazy"><span>Cold rooms and freezers</span></a></li>
+          <li><a href="watch/servers.html"><img src="img/thing-servers-small.webp" alt="" width="320" height="200" loading="lazy"><span>Servers and IT</span></a></li>
+          <li><a href="watch/buildings.html"><img src="img/thing-buildings-small.webp" alt="" width="320" height="200" loading="lazy"><span>Buildings and data centres</span></a></li>
+          <li><a href="watch/manufacturing.html"><img src="img/thing-manufacturing-small.webp" alt="" width="320" height="200" loading="lazy"><span>Machines and production</span></a></li>
+          <li><a href="watch/energy.html"><img src="img/thing-energy-small.webp" alt="" width="320" height="200" loading="lazy"><span>Solar, wind and batteries</span></a></li>
+          <li><a href="watch/water.html"><img src="img/thing-water-small.webp" alt="" width="320" height="200" loading="lazy"><span>Water and wastewater</span></a></li>
+          <li><a href="watch/farms.html"><img src="img/thing-farms-small.webp" alt="" width="320" height="200" loading="lazy"><span>Farms and greenhouses</span></a></li>
+          <li><a href="watch/fleets.html"><img src="img/thing-fleets-small.webp" alt="" width="320" height="200" loading="lazy"><span>Vehicles and equipment</span></a></li>
+          <li><a href="watch/labs.html"><img src="img/thing-labs-small.webp" alt="" width="320" height="200" loading="lazy"><span>Laboratories</span></a></li>
+          <li><a href="watch/construction.html"><img src="img/thing-construction-small.webp" alt="" width="320" height="200" loading="lazy"><span>Construction and modular</span></a></li>
+        </ul><p class="all"><a href="watch.html">See all of them on one page <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.500 8h10.500M8.500 3.500 13 8l-4.500 4.500"/></svg></a></p></div></div></details>
+      <a href="security.html">Security</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="try.html" aria-current="page">Try it</a>
+      <a class="btn" href="contact.html">Get started</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="dark phero tight trial"><div class="w">
+  <h1>Break something. <span>See what PAEIS says.</span></h1>
+  <p class="lede">No sign-up. Turn the readings yourself, or let the thing wear out: a few days pass in seconds. The score and the rules for messages are the ones in the product.</p>
+</div></section>
+<section class="dark flush"><div class="w">
+  <div class="tabs" role="tablist" aria-label="Pick something"><button role="tab" type="button" aria-selected="true" aria-controls="lab">Cold storage</button><button role="tab" type="button" aria-selected="false" aria-controls="lab">Servers</button><button role="tab" type="button" aria-selected="false" aria-controls="lab">Buildings</button><button role="tab" type="button" aria-selected="false" aria-controls="lab">Production</button><button role="tab" type="button" aria-selected="false" aria-controls="lab">Energy</button><button role="tab" type="button" aria-selected="false" aria-controls="lab">Water</button><button role="tab" type="button" aria-selected="false" aria-controls="lab">Farms</button><button role="tab" type="button" aria-selected="false" aria-controls="lab">Fleets</button><button role="tab" type="button" aria-selected="false" aria-controls="lab">Labs</button><button role="tab" type="button" aria-selected="false" aria-controls="lab">Construction</button></div>
+  <div class="lab" id="lab" role="tabpanel">
+    <div class="see"><div class="relit"><img src="img/thing-cold.webp" alt="Walk-in freezer"></div><div class="readout" aria-live="off"><b>100</b><span><strong>Healthy</strong><i>Freezer room 1</i></span></div></div>
+    <div class="turn"><div class="row"><button class="btn" id="wear" type="button">Let it wear out</button><button class="btn line" id="reset" type="button">Reset</button></div><p class="small sumline num"></p><div class="dials"></div></div>
+    <div class="plotbox"><svg role="img" aria-label="The reading that wears out, over time"></svg></div>
+    <ul class="msgs" aria-live="polite"></ul>
+  </div>
+  <p class="note">Everything here runs in your browser with made-up readings and example limits. The product also learns how much each reading should count, so its scores, and the hour of a message, can differ. Nothing you do is sent anywhere.</p>
+  <noscript><p class="note">This page needs JavaScript.</p></noscript>
+</div></section>
+<script type="application/json" id="infos">{"cold":{"w":1400,"h":1050,"order":["cold"],"things":{"cold":{"c":[0.5,0.6617],"front":[0.5,0.9115],"xy":[0,0]}},"cam":{"pos":[0,-5.31,2.957],"tr":[0.5,1.72072,-0.38182],"br":[0.5,1.40619,-1.06268],"bl":[-0.5,1.40619,-1.06268],"tl":[-0.5,1.72072,-0.38182]},"cols":1,"rows":1},"servers":{"w":1400,"h":1050,"order":["servers"],"things":{"servers":{"c":[0.5,0.6471],"front":[0.5,0.8951],"xy":[0,0]}},"cam":{"pos":[0,-5.31,2.921],"tr":[0.5,1.72029,-0.38374],"br":[0.5,1.40501,-1.06425],"bl":[-0.5,1.40501,-1.06425],"tl":[-0.5,1.72029,-0.38374]},"cols":1,"rows":1},"buildings":{"w":1400,"h":1050,"order":["buildings"],"things":{"buildings":{"c":[0.5,0.7343],"front":[0.5,0.9552],"xy":[0,0]}},"cam":{"pos":[0,-5.94,3.318],"tr":[0.5,1.73125,-0.33085],"br":[0.5,1.43696,-1.0207],"bl":[-0.5,1.43696,-1.0207],"tl":[-0.5,1.73125,-0.33085]},"cols":1,"rows":1},"manufacturing":{"w":1400,"h":1050,"order":["manufacturing"],"things":{"manufacturing":{"c":[0.5,0.6275],"front":[0.5,0.8732],"xy":[0,0]}},"cam":{"pos":[0,-5.31,2.873],"tr":[0.5,1.71972,-0.3863],"br":[0.5,1.40342,-1.06634],"bl":[-0.5,1.40342,-1.06634],"tl":[-0.5,1.71972,-0.3863]},"cols":1,"rows":1},"energy":{"w":1400,"h":1050,"order":["energy"],"things":{"energy":{"c":[0.5,0.7618],"front":[0.5,0.9513],"xy":[0,0]}},"cam":{"pos":[0,-6.84,3.88],"tr":[0.5,1.73277,-0.32279],"br":[0.5,1.44169,-1.01401],"bl":[-0.5,1.44169,-1.01401],"tl":[-0.5,1.73277,-0.32279]},"cols":1,"rows":1},"water":{"w":1400,"h":1050,"order":["water"],"things":{"water":{"c":[0.5,0.6324],"front":[0.5,0.8787],"xy":[0,0]}},"cam":{"pos":[0,-5.31,2.885],"tr":[0.5,1.71987,-0.38566],"br":[0.5,1.40382,-1.06582],"bl":[-0.5,1.40382,-1.06582],"tl":[-0.5,1.71987,-0.38566]},"cols":1,"rows":1},"farms":{"w":1400,"h":1050,"order":["farms"],"things":{"farms":{"c":[0.5,0.593],"front":[0.5,0.8344],"xy":[0,0]}},"cam":{"pos":[0,-5.31,2.789],"tr":[0.5,1.71871,-0.39077],"br":[0.5,1.40065,-1.06998],"bl":[-0.5,1.40065,-1.06998],"tl":[-0.5,1.71871,-0.39077]},"cols":1,"rows":1},"fleets":{"w":1400,"h":1050,"order":["fleets"],"things":{"fleets":{"c":[0.5,0.6177],"front":[0.5,0.8621],"xy":[0,0]}},"cam":{"pos":[0,-5.31,2.849],"tr":[0.5,1.71943,-0.38758],"br":[0.5,1.40263,-1.06738],"bl":[-0.5,1.40263,-1.06738],"tl":[-0.5,1.71943,-0.38758]},"cols":1,"rows":1},"labs":{"w":1400,"h":1050,"order":["labs"],"things":{"labs":{"c":[0.5,0.6177],"front":[0.5,0.8621],"xy":[0,0]}},"cam":{"pos":[0,-5.31,2.849],"tr":[0.5,1.71943,-0.38758],"br":[0.5,1.40263,-1.06738],"bl":[-0.5,1.40263,-1.06738],"tl":[-0.5,1.71943,-0.38758]},"cols":1,"rows":1},"construction":{"w":1400,"h":1050,"order":["construction"],"things":{"construction":{"c":[0.5,0.7566],"front":[0.5,0.9456],"xy":[0,0]}},"cam":{"pos":[0,-6.84,3.868],"tr":[0.5,1.73246,-0.32443],"br":[0.5,1.44073,-1.01536],"bl":[-0.5,1.44073,-1.01536],"tl":[-0.5,1.73246,-0.32443]},"cols":1,"rows":1}}</script>
+
+<section class="band"><div class="w"><div><h2>Now with your own numbers.</h2><p>The next step is one real thing of yours, on your own server.</p></div><div class="row"><a class="btn" href="contact.html">Get started <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.500 8h10.500M8.500 3.500 13 8l-4.500 4.500"/></svg></a><a class="btn line" href="pricing.html">See the prices</a></div></div></section>
+</main>
+<footer class="dark">
+  <div class="w">
+    <div class="cols">
+      <div><a class="brand" href="index.html"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M17.900 5.170A11 11 0 1 0 26.830 14.100" stroke="currentColor" stroke-width="4.600" stroke-linecap="round"/><circle cx="24.600" cy="7.400" r="3.700" fill="#ff2f62"/></svg>PAEIS</a><p>One health score for everything you run,<br>on your own server.</p></div>
+      <div><h2>Product</h2><ul><li><a href="product.html">How it works</a></li><li><a href="try.html">Try it</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="security.html">Security</a></li></ul></div>
+      <div><h2>What you can watch</h2><ul><li><a href="watch/cold.html">Cold rooms and freezers</a></li><li><a href="watch/servers.html">Servers and IT</a></li><li><a href="watch/buildings.html">Buildings and data centres</a></li><li><a href="watch/manufacturing.html">Machines and production</a></li><li><a href="watch/energy.html">Solar, wind and batteries</a></li></ul></div>
+      <div><h2><span class="hide">More</span>&nbsp;</h2><ul><li><a href="watch/water.html">Water and wastewater</a></li><li><a href="watch/farms.html">Farms and greenhouses</a></li><li><a href="watch/fleets.html">Vehicles and equipment</a></li><li><a href="watch/labs.html">Laboratories</a></li><li><a href="watch/construction.html">Construction and modular</a></li></ul></div>
+      <div><h2>Company</h2><ul><li><a href="investors.html">Investors</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    </div>
+    <div class="end"><span>PAEIS is not a safety system. Do not use it to protect people or to stop a machine.</span><span>This site sets no cookies and loads nothing from other companies. <a href="fonts/OFL.txt">Font licence</a></span></div>
+  </div>
+</footer>
+</body>
+</html>

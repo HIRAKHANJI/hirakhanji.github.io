@@ -1,0 +1,26 @@
+/* Written by tools/build.mjs. */
+@media(min-width:681px){
+.tag[data-id=cold]{left:6.70%;top:77.99%;translate:-50% 12px}.tag[data-id=cold]::after{display:none}
+.tag[data-id=servers]{left:20.42%;top:41.41%}
+.tag[data-id=buildings]{left:54.26%;top:35.62%}
+.tag[data-id=manufacturing]{left:45.19%;top:77.99%;translate:-50% 12px}.tag[data-id=manufacturing]::after{display:none}
+.tag[data-id=energy]{left:37.06%;top:28.54%}
+.tag[data-id=water]{left:71.09%;top:42.55%}
+.tag[data-id=farms]{left:25.94%;top:77.99%;translate:-50% 12px}.tag[data-id=farms]::after{display:none}
+.tag[data-id=fleets]{left:64.43%;top:77.99%;translate:-50% 12px}.tag[data-id=fleets]::after{display:none}
+.tag[data-id=labs]{left:83.68%;top:77.99%;translate:-50% 12px}.tag[data-id=labs]::after{display:none}
+.tag[data-id=construction]{left:88.82%;top:28.54%}
+}
+@media(max-width:680px){
+.tag[data-id=cold]{left:18.71%;top:67.81%;translate:-50% 12px}.tag[data-id=cold]::after{display:none}
+.tag[data-id=servers]{left:35.84%;top:39.96%}
+.tag[data-id=buildings]{left:50.00%;top:27.40%}
+.tag[data-id=manufacturing]{left:50.00%;top:67.81%;translate:-50% 12px}.tag[data-id=manufacturing]::after{display:none}
+.tag[data-id=energy]{left:23.28%;top:23.23%}
+.tag[data-id=water]{left:64.13%;top:40.66%}
+.tag[data-id=farms]{left:8.03%;top:43.08%}
+.tag[data-id=fleets]{left:81.29%;top:67.81%;translate:-50% 12px}.tag[data-id=fleets]::after{display:none}
+.tag[data-id=labs]{left:92.15%;top:42.05%}
+.tag[data-id=construction]{left:76.72%;top:23.23%}
+.tag[data-id=cold] span,.tag[data-id=manufacturing] span,.tag[data-id=fleets] span{display:inline}
+}

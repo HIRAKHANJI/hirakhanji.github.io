@@ -1,0 +1,2 @@
+// Written by tools/build.mjs from src/things.mjs.
+(globalThis.PAEIS = globalThis.PAEIS || {}).things = [{"id":"labs","short":"Labs","thing":"Sample freezer 2","kind":"Ultra-low freezer","readings":[["compressor","Compressor temperature","°C",85,94,75,0.6,0,3],["cabinet","Cabinet","°C",-70,-60,-80,0.4,0,3],["duty","Compressor running","%",80,95,61,1.6,0,2],["room","Room temperature","°C",32,37,21.4,0.3,1,1],["door","Door open","min/day",15,30,5,0.6,0,1]],"fail":{"key":"compressor","hours":120,"with":["duty",0.4],"cause":"The filter is clogged","fix":"Filter cleaned"}}];

@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PAEIS: one health score for everything you run</title>
+<meta name="description" content="Monitoring software for machines, servers, buildings, cold rooms, vehicles and more. It turns readings into a score from 0 to 100, names the one to blame, and runs on your own server.">
+<meta name="theme-color" content="#050609">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PAEIS: one health score for everything you run">
+<meta property="og:description" content="Monitoring software for machines, servers, buildings, cold rooms, vehicles and more. It turns readings into a score from 0 to 100, names the one to blame, and runs on your own server.">
+<meta property="og:image" content="https://hirakhanji.github.io/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ten miniature things to monitor, each in a ring of light. One ring is red.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://hirakhanji.github.io/">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-still.webp" media="(min-width: 681px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-phone-still.webp" media="(max-width: 680px)" fetchpriority="high">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/labels.css">
+<noscript><link rel="stylesheet" href="css/nojs.css"></noscript>
+<script src="js/site.js" defer></script>
+<script src="js/score.js" defer></script>
+<script src="js/sim.js" defer></script>
+<script src="js/things.js" defer></script>
+<script src="js/relight.js" defer></script>
+<script src="js/home.js" defer></script>
+<script src="js/trend.js" defer></script>
+<script src="js/story.js" defer></script>
+<script src="js/clips.js" defer></script>
+</head>
+<body>
+<a class="skip btn" href="#main">Skip to content</a>
+<header class="top dark">
+  <div class="w bar">
+    <a class="brand" href="index.html" aria-label="PAEIS, home"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M17.900 5.170A11 11 0 1 0 26.830 14.100" stroke="currentColor" stroke-width="4.600" stroke-linecap="round"/><circle cx="24.600" cy="7.400" r="3.700" fill="#ff2f62"/></svg>PAEIS</a>
+    <button class="burger" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" aria-hidden="true"><path d="M3.500 8h17M3.500 16h17"/></svg></button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="product.html">Product</a>
+      <details><summary>What you can watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" aria-hidden="true"><path d="M1.500 3.300 5 6.800l3.500-3.500"/></svg></summary>
+        <div class="menu"><div class="w"><ul>
+          <li><a href="watch/cold.html"><img src="img/thing-cold-small.webp" alt="" width="320" height="200" loading="lazy"><span>Cold rooms and freezers</span></a></li>
+          <li><a href="watch/servers.html"><img src="img/thing-servers-small.webp" alt="" width="320" height="200" loading="lazy"><span>Servers and IT</span></a></li>
+          <li><a href="watch/buildings.html"><img src="img/thing-buildings-small.webp" alt="" width="320" height="200" loading="lazy"><span>Buildings and data centres</span></a></li>
+          <li><a href="watch/manufacturing.html"><img src="img/thing-manufacturing-small.webp" alt="" width="320" height="200" loading="lazy"><span>Machines and production</span></a></li>
+          <li><a href="watch/energy.html"><img src="img/thing-energy-small.webp" alt="" width="320" height="200" loading="lazy"><span>Solar, wind and batteries</span></a></li>
+          <li><a href="watch/water.html"><img src="img/thing-water-small.webp" alt="" width="320" height="200" loading="lazy"><span>Water and wastewater</span></a></li>
+          <li><a href="watch/farms.html"><img src="img/thing-farms-small.webp" alt="" width="320" height="200" loading="lazy"><span>Farms and greenhouses</span></a></li>
+          <li><a href="watch/fleets.html"><img src="img/thing-fleets-small.webp" alt="" width="320" height="200" loading="lazy"><span>Vehicles and equipment</span></a></li>
+          <li><a href="watch/labs.html"><img src="img/thing-labs-small.webp" alt="" width="320" height="200" loading="lazy"><span>Laboratories</span></a></li>
+          <li><a href="watch/construction.html"><img src="img/thing-construction-small.webp" alt="" width="320" height="200" loading="lazy"><span>Construction and modular</span></a></li>
+        </ul><p class="all"><a href="watch.html">See all of them on one page <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.500 8h10.500M8.500 3.500 13 8l-4.500 4.500"/></svg></a></p></div></div></details>
+      <a href="security.html">Security</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="try.html">Try it</a>
+      <a class="btn" href="contact.html">Get started</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero dark">
+  <div class="w words">
+    <h1>One health score for everything you run.</h1>
+    <div class="side">
+      <p class="lede" data-claim="score">Machines, servers, buildings, cold rooms, vehicles. PAEIS turns the readings they already have into a score from 0 to 100, and names the one that is pulling it down.</p>
+      <div class="row"><a class="btn" href="try.html">Try it now <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.500 8h10.500M8.500 3.500 13 8l-4.500 4.500"/></svg></a><a class="btn line" href="watch.html">See what you can watch</a></div>
+    </div>
+  </div>
+  <div class="stagewrap" id="stage">
+    <div class="stage relit" data-relight="hero"><picture><source media="(max-width: 680px)" srcset="img/hero-phone-still.webp"><img src="img/hero-still.webp" alt="Ten miniatures on round plinths: a freezer, server racks, a greenhouse, a wind turbine, a pump, an office tower, a truck, a water tank, a lab bench and a crane. Each stands in a ring of light. The freezer's ring is red." width="2400" height="1200" fetchpriority="high"></picture><script type="application/json">{"w":2400,"h":1200,"order":["manufacturing","servers","buildings","cold","energy","water","farms","fleets","labs","construction"],"things":{"manufacturing":{"c":[0.4544,0.7063],"top":[0.4531,0.5409],"front":[0.4519,0.7799],"xy":[-0.6875,0]},"servers":{"c":[0.212,0.5776],"top":[0.2042,0.4141],"front":[0.1976,0.6372],"xy":[-4.8125,2.31]},"buildings":{"c":[0.5411,0.5776],"top":[0.5426,0.3562],"front":[0.5432,0.6372],"xy":[0.6875,2.31]},"cold":{"c":[0.0898,0.7063],"top":[0.0766,0.5159],"front":[0.067,0.7799],"xy":[-6.1875,0]},"energy":{"c":[0.3766,0.5776],"top":[0.3706,0.2854],"front":[0.3704,0.6372],"xy":[-2.0625,2.31]},"water":{"c":[0.7057,0.5776],"top":[0.7109,0.4255],"front":[0.716,0.6372],"xy":[3.4375,2.31]},"farms":{"c":[0.2721,0.7063],"top":[0.2674,0.5842],"front":[0.2594,0.7799],"xy":[-3.4375,0]},"fleets":{"c":[0.6367,0.7063],"top":[0.6401,0.5595],"front":[0.6443,0.7799],"xy":[2.0625,0]},"labs":{"c":[0.819,0.7063],"top":[0.8266,0.5657],"front":[0.8368,0.7799],"xy":[4.8125,0]},"construction":{"c":[0.8703,0.5776],"top":[0.8882,0.2854],"front":[0.8888,0.6372],"xy":[6.1875,2.31]}},"cam":{"pos":[0,-17.5,9.2],"tr":[0.5,1.29884,-0.28283],"br":[0.5,1.10247,-0.74266],"bl":[-0.5,1.10247,-0.74266],"tl":[-0.5,1.29884,-0.28283]},"cols":2,"rows":5}</script><script type="application/json">{"w":1080,"h":1350,"order":["manufacturing","servers","buildings","cold","energy","water","farms","fleets","labs","construction"],"things":{"manufacturing":{"c":[0.5,0.6135],"top":[0.5,0.5172],"front":[0.5,0.6781],"xy":[0,0]},"servers":{"c":[0.3638,0.4985],"top":[0.3584,0.3996],"front":[0.3578,0.5522],"xy":[-1.375,2.31]},"buildings":{"c":[0.5,0.402],"top":[0.5,0.274],"front":[0.5,0.4472],"xy":[0,4.62]},"cold":{"c":[0.2017,0.6135],"top":[0.1876,0.5024],"front":[0.1871,0.6781],"xy":[-2.75,0]},"energy":{"c":[0.2495,0.402],"top":[0.2328,0.2323],"front":[0.2393,0.4472],"xy":[-2.75,4.62]},"water":{"c":[0.6362,0.4985],"top":[0.6413,0.4066],"front":[0.6422,0.5522],"xy":[1.375,2.31]},"farms":{"c":[0.0915,0.4985],"top":[0.0803,0.4308],"front":[0.0733,0.5522],"xy":[-4.125,2.31]},"fleets":{"c":[0.7983,0.6135],"top":[0.8091,0.5281],"front":[0.8129,0.6781],"xy":[2.75,0]},"labs":{"c":[0.9085,0.4985],"top":[0.9215,0.4205],"front":[0.9267,0.5522],"xy":[4.125,2.31]},"construction":{"c":[0.7505,0.402],"top":[0.7672,0.2323],"front":[0.7607,0.4472],"xy":[2.75,4.62]}},"cam":{"pos":[0,-15.5,12.5],"tr":[0.4,1.69718,-0.57932],"br":[0.4,1.12309,-1.39811],"bl":[-0.4,1.12309,-1.39811],"tl":[-0.4,1.69718,-0.57932]},"cols":2,"rows":5}</script>
+      <div class="tags"><a class="tag bad" data-id="cold" href="watch/cold.html"><b><span>Cold storage</span><i>52</i></b></a><a class="tag" data-id="servers" href="watch/servers.html"><b><span>Servers</span><i>97</i></b></a><a class="tag" data-id="buildings" href="watch/buildings.html"><b><span>Buildings</span><i>97</i></b></a><a class="tag" data-id="manufacturing" href="watch/manufacturing.html"><b><span>Production</span><i>97</i></b></a><a class="tag" data-id="energy" href="watch/energy.html"><b><span>Energy</span><i>97</i></b></a><a class="tag" data-id="water" href="watch/water.html"><b><span>Water</span><i>97</i></b></a><a class="tag" data-id="farms" href="watch/farms.html"><b><span>Farms</span><i>97</i></b></a><a class="tag" data-id="fleets" href="watch/fleets.html"><b><span>Fleets</span><i>97</i></b></a><a class="tag" data-id="labs" href="watch/labs.html"><b><span>Labs</span><i>97</i></b></a><a class="tag" data-id="construction" href="watch/construction.html"><b><span>Construction</span><i>97</i></b></a></div>
+      <div class="say" aria-hidden="true"><strong></strong><u></u><span></span><div class="meter"><i></i></div><small><em></em><b></b></small></div>
+    </div>
+  </div>
+  <div class="w herofoot"><span data-claim="cap">3D pictures, simulated readings, and the product's own sum.</span><button id="pause" type="button">Pause the animation</button></div>
+</section>
+
+<section class="sec">
+  <div class="w">
+    <div class="head"><h2>Numbers in. One score out. <span>And the reading to blame, by name.</span></h2></div>
+    <div class="tabs" role="tablist" aria-label="Pick something to watch"><button role="tab" type="button" aria-selected="true" aria-controls="sum">Cold storage<i></i></button><button role="tab" type="button" aria-selected="false" aria-controls="sum">Servers<i></i></button><button role="tab" type="button" aria-selected="false" aria-controls="sum">Buildings<i></i></button><button role="tab" type="button" aria-selected="false" aria-controls="sum">Production<i></i></button><button role="tab" type="button" aria-selected="false" aria-controls="sum">Energy<i></i></button><button role="tab" type="button" aria-selected="false" aria-controls="sum">Water<i></i></button><button role="tab" type="button" aria-selected="false" aria-controls="sum">Farms<i></i></button><button role="tab" type="button" aria-selected="false" aria-controls="sum">Fleets<i></i></button><button role="tab" type="button" aria-selected="false" aria-controls="sum">Labs<i></i></button><button role="tab" type="button" aria-selected="false" aria-controls="sum">Construction<i></i></button></div>
+    <div class="sum" id="sum" role="tabpanel">
+      <div class="pic"><img src="img/thing-cold.webp" alt="Walk-in freezer" loading="lazy"><img class="hot" src="img/thing-cold-hot.webp" alt="" loading="lazy"><p>Freezer room 1<span>Walk-in freezer</span></p></div>
+      <div class="reads"><div class="read"><span>Compressor discharge</span><b>81 <small>°C</small></b><div class="track"><i></i></div></div><div class="read"><span>Room air</span><b>-21 <small>°C</small></b><div class="track"><i></i></div></div><div class="read"><span>Condensing temperature</span><b>41 <small>°C</small></b><div class="track"><i></i></div></div><div class="read"><span>Compressor current</span><b>77 <small>%</small></b><div class="track"><i></i></div></div><div class="read"><span>Door open</span><b>4 <small>min/h</small></b><div class="track"><i></i></div></div></div>
+      <div class="wires"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg></div>
+      <div class="out"><p class="score">100</p><p class="state">Healthy</p><p class="why">Nothing needs you here.</p></div>
+      <div class="strip" aria-hidden="true"><i></i></div>
+      <div class="bands"><span><b>0 to 49</b>Critical</span><span><b>50 to 79</b>Warning</span><span><b>80 to 100</b>Healthy</span></div>
+    </div>
+    <p class="note" data-claim="cap">Simulated readings, scored with the product's own sum. You decide what is normal for each one. A very bad reading holds the whole score down, so healthy ones cannot hide it.</p>
+  </div>
+</section>
+
+<section class="story dark" id="story">
+  <div class="pin">
+    <div class="w top2"><div><h2>It sees the slow ones coming.</h2><p class="lede">Four days in the life of one freezer.</p></div><p class="now"><span>Score</span><b>100</b></p></div>
+    <div class="w"><div class="plot"><svg role="img" aria-label="The compressor's discharge temperature climbs from 81 toward its limit of 107 degrees over three days, and falls back after the condenser is cleaned."></svg></div></div>
+    <div class="w"><ol class="beats"><li class="beat"><time>Monday 00:00</time><h3>All normal</h3><p>The compressor's discharge line is at 81 °C. The score is 100.</p></li><li class="beat"><time>Tuesday 14:10</time><h3>The drift is spotted</h3><p>88 °C is still fine, and the score is still 100. The direction gives it away.</p></li><li class="beat"><time>Wednesday 18:00</time><h3>The first message</h3><p>Less than a day to the limit at the current pace. The channels you set up all get it.</p></li><li class="beat"><time>Thursday 06:10</time><h3>The score falls</h3><p>Nobody came by yet. Below 80, a second message goes out and names the reading.</p></li><li class="beat"><time>Thursday 10:50</time><h3>Someone cleans the coil</h3><p>The score got down to 56. The reading falls, and the score comes back by itself.</p></li></ol></div>
+  </div>
+  <script type="application/json">{"step":0.3273,"end":99.82,"stop":82.85538461538462,"from":81,"best":95,"limit":107,"vs":[81.14,80.68,80.77,80.01,81.18,80.93,81.94,80.78,80.68,80.82,81.49,81.29,81.37,81.72,81.42,80.49,81.65,80.62,81.31,81.74,81.26,81.59,80.2,81.1,81.88,80.19,81.42,81.22,80.78,83.28,81.03,80.7,81.22,79.97,81.44,80.98,80.65,81.49,79.91,80.53,81.62,80.48,81,81.7,80.88,80.28,81.54,81.51,80.83,81.85,82.02,81.67,80.5,80.82,80.46,82.03,81.95,81.36,80.64,80.81,80.98,81.06,81.53,80.29,82.31,80.91,81.6,81.34,82.63,82.46,81.76,82.22,82.26,81.06,82.5,82.39,82.91,83.51,83.11,82.92,84.26,82.37,83.43,83.88,83,82.91,84.14,83.79,84.81,83.4,83.82,84,84.14,84.3,84.85,85.98,84.84,85.4,87.05,84.82,85.63,84.23,85.65,86,86.13,86.4,84.63,86.24,86.21,86.3,84.87,86.88,87.42,86.9,88.05,87.91,87.43,86.84,87.38,88.38,87.57,88.01,86.96,89.5,87.92,88.7,87.86,88.2,89.51,89.78,89.26,89.62,90.4,90.15,89.02,89.23,89.6,91.15,90.67,89.27,90.57,89.79,89.67,90.97,90.25,90.66,91.07,91.22,91.04,91.5,91.96,92.23,91.63,91.71,91.33,90.78,92.51,92.26,91.35,93.43,93.42,91.93,92.91,92.86,92.67,92.95,92.95,93.52,93.09,93.63,93.26,93.82,94.1,95.3,93.66,94.52,94.2,94.52,95.32,93.92,95.21,94.34,94.91,96.29,96.34,96.6,95.85,95.07,95.18,95.44,97.7,96.01,96.89,97.25,96.71,97.36,96.78,96.64,96.59,97.51,97.87,98.06,97.62,98.12,98.82,98.16,97.58,97.6,98.95,98.52,98.07,98.27,99.52,99.38,99.88,98.4,100.11,99.8,99.41,99.72,100.58,99.01,99.96,99.33,100.1,99.31,100.18,100.47,100.17,102.15,100.7,99.95,100.98,100.62,100.46,100.97,101.04,100.73,101.99,101.63,103.21,102.72,101.57,102.41,102.69,101.52,103.15,101.87,102.22,102.54,104.75,103.91,104.37,102.34,102.07,99.62,97.17,94.87,93.77,91.28,89.78,89.37,88.81,87.19,86.18,86.08,84.73,84.81,84.49,83.88,83.34,83.58,82.89,82.03,81.54,82.63,81.97,82.6,81.62,81.48,82.02,81.91,81.64,80.03,81.96,80.9,81.64,81.25,81.65,81.85,80.77,81.12,81.31,80.99,81.91,81.74,81.14,80.86,80.34,80.53,80.29,81.36,80.77,80.84,80.4,81.12],"score":[100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,99.5,99.1,98.4,98.4,98.1,97.9,97.4,97.6,97.4,96.9,96.4,95.6,95.1,95.5,95.3,95.1,94.8,94.3,94.3,93.8,93,92.4,92.4,92.5,92.2,91.9,91.9,92.1,91.6,91,90.1,90.3,89.8,89.2,88.7,88.7,88.2,88.6,88,88.3,88.2,88.2,88,88.1,87.6,86.3,84.7,84.8,82.9,82.3,82.3,81.4,82.7,82.7,80.2,79.5,76.4,73.7,73,71.3,69,69.6,67.8,69.4,70,68.8,66,64.6,61.2,62.1,60.4,58.5,56.3,90.2,93.8,96.3,98.7,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100],"eta":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,51.5,52.9,52.5,50.1,52.1,54.8,51.3,50,48.7,50.7,51.5,50.4,47.2,40.4,41.3,39.8,37.6,41.1,42.2,42.6,39.2,36.8,38.6,38,41.8,42.1,41.9,43.5,43.4,42.6,39.8,40.4,40.5,39.9,39.5,39.3,39.6,39.9,40.7,39.5,38.6,39.4,39.6,38.5,38.5,38.4,38,37.9,37.6,37.4,37.1,37.2,36.5,36.5,36.4,35.9,35.3,35.4,35,34.4,34.1,33.7,33.7,33.5,33.3,33.3,32.3,30.4,29.5,28.9,29.4,30,30.5,28.8,28.7,28.4,27.6,27.1,26.1,25.5,25.3,25.7,25.3,24.5,23.6,23.3,23,22.1,22,22.3,22.6,21.8,21.4,21.8,21.7,20.9,20.2,19.8,19.8,19.1,18.8,18.9,18.6,17.8,18.1,18.1,18,17.8,17.5,17.1,16.9,16.8,16.2,16,16.1,16,15.8,15.7,15.5,15.3,15,14.6,14.4,14,13.5,13.2,12.9,12.7,12.6,12.1,11.9,11.6,11.3,10.8,10.4,10,9.8,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],"marks":[{"t":0},{"t":38.29},{"t":66.11},{"t":78.22},{"t":82.86}]}</script>
+</section>
+<section class="dark undernote"><div class="w"><p class="note" data-claim="drift-rule">Simulated readings, run through the product's own rules. Things that break without wearing first give no notice, and PAEIS will not pretend otherwise.</p></div></section>
+
+<section class="sec mist">
+  <div class="w">
+    <div class="head"><h2>If it has numbers, PAEIS can watch it. <span>Your field is probably here.</span></h2></div>
+    <div class="things">
+      <a class="thing" href="watch/cold.html"><img src="img/thing-cold.webp" alt="" width="1400" height="1050" loading="lazy"><img class="hot" src="img/thing-cold-hot.webp" alt="" loading="lazy"><div><h3>Cold storage</h3><p>Chillers, blast freezers, reefer containers</p><span class="bad"><p>Condenser coil is dirty</p></span></div></a>
+      <a class="thing" href="watch/servers.html"><img src="img/thing-servers.webp" alt="" width="1400" height="1050" loading="lazy"><img class="hot" src="img/thing-servers-hot.webp" alt="" loading="lazy"><div><h3>Servers</h3><p>Virtual machines, storage boxes, network links</p><span class="bad"><p>Old logs are never deleted</p></span></div></a>
+      <a class="thing" href="watch/buildings.html"><img src="img/thing-buildings.webp" alt="" width="1400" height="1050" loading="lazy"><img class="hot" src="img/thing-buildings-hot.webp" alt="" loading="lazy"><div><h3>Buildings</h3><p>Air handling units, generators, lifts</p><span class="bad"><p>One cell is ageing</p></span></div></a>
+      <a class="thing" href="watch/manufacturing.html"><img src="img/thing-manufacturing.webp" alt="" width="1400" height="1050" loading="lazy"><img class="hot" src="img/thing-manufacturing-hot.webp" alt="" loading="lazy"><div><h3>Production</h3><p>Compressors, conveyors, sealers and fillers</p><span class="bad"><p>Bearing is wearing</p></span></div></a>
+      <a class="thing" href="watch/energy.html"><img src="img/thing-energy.webp" alt="" width="1400" height="1050" loading="lazy"><img class="hot" src="img/thing-energy-hot.webp" alt="" loading="lazy"><div><h3>Energy</h3><p>Wind turbines, battery containers, transformers</p><span class="bad"><p>A fan guard is clogged</p></span></div></a>
+      <a class="thing" href="watch/water.html"><img src="img/thing-water.webp" alt="" width="1400" height="1050" loading="lazy"><img class="hot" src="img/thing-water-hot.webp" alt="" loading="lazy"><div><h3>Water</h3><p>Pumping stations, tanks and reservoirs, aeration basins</p><span class="bad"><p>The filter is overdue for a wash</p></span></div></a>
+      <a class="thing" href="watch/farms.html"><img src="img/thing-farms.webp" alt="" width="1400" height="1050" loading="lazy"><img class="hot" src="img/thing-farms-hot.webp" alt="" loading="lazy"><div><h3>Farms</h3><p>Barns, grain silos, irrigation pumps</p><span class="bad"><p>A roof vent is stuck</p></span></div></a>
+      <a class="thing" href="watch/fleets.html"><img src="img/thing-fleets.webp" alt="" width="1400" height="1050" loading="lazy"><img class="hot" src="img/thing-fleets-hot.webp" alt="" loading="lazy"><div><h3>Fleets</h3><p>Forklifts, excavators, boats</p><span class="bad"><p>A valve stem is leaking</p></span></div></a>
+      <a class="thing" href="watch/labs.html"><img src="img/thing-labs.webp" alt="" width="1400" height="1050" loading="lazy"><img class="hot" src="img/thing-labs-hot.webp" alt="" loading="lazy"><div><h3>Labs</h3><p>Incubators, clean rooms, water purifiers</p><span class="bad"><p>The filter is clogged</p></span></div></a>
+      <a class="thing" href="watch/construction.html"><img src="img/thing-construction.webp" alt="" width="1400" height="1050" loading="lazy"><img class="hot" src="img/thing-construction-hot.webp" alt="" loading="lazy"><div><h3>Construction</h3><p>Generators, tower cranes, dewatering pumps</p><span class="bad"><p>The heater has stopped</p></span></div></a>
+      <div class="thing any"><div><p class="big">Something else? Send it as one short message.</p><code>{"entity_type": "kiln",<br>&nbsp;"entity": "Kiln 4",<br>&nbsp;"data": {"temperature": 1184}}</code></div><div><p data-claim="push">Any script or device that can send this, with a key from PAEIS, can be watched. You say what is good and where the limit is. Beehives and coffee machines included.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark">
+  <div class="w">
+    <div class="head"><h2>This is the real thing. <span>Not a drawing of it.</span></h2></div>
+    <div class="shots">
+      <figure class="shot wide whole"><figcaption><h3>Everything on one screen</h3><p>Ten kinds of things, forty in all. The three that need someone stand out.</p></figcaption><div class="crop"><img class="" src="media/dash.webp" alt="The PAEIS dashboard with ten kinds of equipment and their scores" width="2000" height="544" loading="lazy"></div></figure>
+      <figure class="shot wide whole"><figcaption><h3>The sum, in the open</h3><p>Every reading, its limit, its weight and the points it costs. You can check it by hand: 100 − 27.7 − 1.3 = 71.0.</p></figcaption><div class="crop"><img class="" src="media/sum.webp" alt="The table that shows how a score is made" width="2000" height="745" loading="lazy"></div></figure>
+      <figure class="shot "><figcaption><h3>The warning, in plain words</h3><p>“About 12 h at the current pace, often sooner.” Never a promise.</p></figcaption><div class="crop"><img class="" src="media/drift.webp" alt="A reading climbing toward its limit, with the warning" width="1800" height="1021" loading="lazy"></div></figure>
+      <figure class="shot "><figcaption><h3>Whatever you already have</h3><p>Freezers, servers and solar inverters, each from its own system, side by side.</p></figcaption><div class="crop"><img class="" src="media/sources.webp" alt="Data sources of different fields, all connected" width="1500" height="1050" loading="lazy"></div></figure>
+      <figure class="shot wide flat"><figcaption><h3>A person decides</h3><p>PAEIS can open a work order or call another system. It asks first, unless an owner turns that off.</p></figcaption><div class="crop"><img class="" src="media/approve.webp" alt="An alert waiting for approval" width="2200" height="471" loading="lazy"></div></figure>
+    </div>
+    <p class="note">Real screens from PAEIS. The readings in them are simulated. The app learns how much each reading should count, so its score can differ from the examples above.<span class="swipe"> Swipe the pictures sideways to see the rest of them.</span></p>
+    <p class="gap"><a class="more" href="product.html">Walk through the product <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.500 8h10.500M8.500 3.500 13 8l-4.500 4.500"/></svg></a></p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="w two">
+    <div>
+      <h2>It lives on your server. <span>So do your readings.</span></h2>
+      <ul class="facts">
+        <li data-claim="self-hosted"><svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="20" height="7" rx="2"/><rect x="3" y="15" width="20" height="7" rx="2"/><path d="M7 7.500h.01M7 18.500h.01"/></svg><div><h3>One small server, yours</h3><p>In your building or in your own cloud account. Readings, scores and settings are stored there.</p></div></li>
+        <li data-claim="no-phone-home"><svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13a10 10 0 0 1 20 0M7.500 14a5.500 5.500 0 0 1 11 0M13 19h.01M4 4l18 18"/></svg><div><h3>Nothing is sent to us</h3><p>No licence check, no usage report. If we closed tomorrow, your install would keep running.</p></div></li>
+        <li data-claim="onsite"><svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h12v18H9M4 13h11M11.500 9.500 15 13l-3.500 3.500"/></svg><div><h3>It reads. It does not steer.</h3><p>PAEIS has no function that writes to a controller. Actions such as opening a work order ask a person first, unless an owner turns that off.</p></div></li>
+      </ul>
+      <p class="gap"><a class="more" href="security.html">Read the security page <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.500 8h10.500M8.500 3.500 13 8l-4.500 4.500"/></svg></a></p>
+    </div>
+    <div class="round"><div class="relit still43" data-relight="thing-box" data-dir="img/"><img src="img/thing-box.webp" alt="A small server in a ring of cold light" width="1400" height="1050" loading="lazy"><script type="application/json">{"w":1400,"h":1050,"order":["box"],"things":{"box":{"c":[0.5,0.5632],"front":[0.5,0.8009],"xy":[0,0]}},"cam":{"pos":[0,-5.31,2.717],"tr":[0.5,1.71784,-0.39459],"br":[0.5,1.39826,-1.07309],"bl":[-0.5,1.39826,-1.07309],"tl":[-0.5,1.71784,-0.39459]},"cols":1,"rows":1}</script></div></div>
+  </div>
+</section>
+
+<section class="sec sky">
+  <div class="w">
+    <div class="head"><h2>Tested on 100 engines, run until they failed.</h2><p class="lede">NASA publishes the readings of simulated jet engines, from healthy to broken. We played 100 of them through PAEIS, one reading at a time.</p></div>
+    <figure class="engines"><ol role="img" aria-label="100 dots, one per engine, by the number of flights between the first warning and the failure. The shortest is 35, most lie between 40 and 110."><li><i></i><i></i><i></i></li><li data-n="150"><i></i><i></i><i></i></li><li><i></i></li><li></li><li><i></i></li><li><i></i><i></i><i></i><i></i><i></i><i></i></li><li data-n="100"><i></i><i></i><i></i><i></i></li><li><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></li><li><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></li><li><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></li><li><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></li><li data-n="50"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></li><li><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></li><li><i></i></li><li></li><li></li><li data-n=""></li></ol><figcaption><span>160 flights or more before failure</span><span>Each dot is one engine, placed where PAEIS first warned</span><b>Failure</b></figcaption></figure>
+    <div class="figs">
+      <div data-claim="benchmark"><b>100 of 100</b><p>were warned about before they failed. Half got at least 72 flights of notice, the shortest 35.</p></div>
+      <div data-claim="benchmark"><b>1.4 to 5.5%</b><p>of the checks on healthy engines raised a drift warning they should not have. Seven of the 100 first warnings came while the engine still counted as healthy.</p></div>
+      <div data-claim="countdown"><b>“About”</b><p>is a word we mean. A countdown at the current pace is a reason to look now, not an appointment: the limit usually came sooner, often in less than half the time.</p></div>
+    </div>
+    <p class="note" data-claim="benchmark-swap">The limits came from other engines, not from the ones being tested. With the two halves swapped, the other 100 were all warned about too, at least 38 flights ahead. This tests the drift warning on the screen. Alerts for a low score are not counted, and with limits borrowed from other engines many healthy ones would have raised those too.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="w">
+    <div class="head"><h2>Prices you can read. <span>No fee per user, per sensor or per reading.</span></h2></div>
+    <div class="plans" data-claim="offer">
+      <div class="plan"><h3>Founding pilot</h3><p>For the first three customers</p><p class="fig"><small>USD</small>950</p><p>once, for 60 days</p><ul><li>We set it up with you, on your server</li><li>We go through every warning together, each week</li><li>The price comes off your first year if you decide within 30 days</li></ul><a class="btn" href="contact.html">Ask for a pilot</a></div>
+      <div class="plan"><h3>One site</h3><p>One place, one team</p><p class="fig"><small>USD</small>299</p><p>a month, billed yearly</p><ul><li>Up to 100 people, no fee per person</li><li>Any kind of thing, mixed as you like</li><li>Updates, and up to two hours of help a month</li></ul><a class="btn line" href="contact.html">Talk to us</a></div>
+      <div class="plan"><h3>Larger site</h3><p>Several lines, halls or teams</p><p class="fig"><small>USD</small>799</p><p>a month, billed yearly</p><ul><li>Everything in One site</li><li>Separate workspaces for teams, which we set up for you</li><li>For places with several lines or departments to connect</li></ul><a class="btn line" href="contact.html">Talk to us</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="ask dark sec">
+  <div class="relit " data-relight="hero" data-dir="img/"><img src="img/hero-still.webp" alt="" width="2400" height="1200" loading="lazy"><script type="application/json">{"w":2400,"h":1200,"order":["manufacturing","servers","buildings","cold","energy","water","farms","fleets","labs","construction"],"things":{"manufacturing":{"c":[0.4544,0.7063],"top":[0.4531,0.5409],"front":[0.4519,0.7799],"xy":[-0.6875,0]},"servers":{"c":[0.212,0.5776],"top":[0.2042,0.4141],"front":[0.1976,0.6372],"xy":[-4.8125,2.31]},"buildings":{"c":[0.5411,0.5776],"top":[0.5426,0.3562],"front":[0.5432,0.6372],"xy":[0.6875,2.31]},"cold":{"c":[0.0898,0.7063],"top":[0.0766,0.5159],"front":[0.067,0.7799],"xy":[-6.1875,0]},"energy":{"c":[0.3766,0.5776],"top":[0.3706,0.2854],"front":[0.3704,0.6372],"xy":[-2.0625,2.31]},"water":{"c":[0.7057,0.5776],"top":[0.7109,0.4255],"front":[0.716,0.6372],"xy":[3.4375,2.31]},"farms":{"c":[0.2721,0.7063],"top":[0.2674,0.5842],"front":[0.2594,0.7799],"xy":[-3.4375,0]},"fleets":{"c":[0.6367,0.7063],"top":[0.6401,0.5595],"front":[0.6443,0.7799],"xy":[2.0625,0]},"labs":{"c":[0.819,0.7063],"top":[0.8266,0.5657],"front":[0.8368,0.7799],"xy":[4.8125,0]},"construction":{"c":[0.8703,0.5776],"top":[0.8882,0.2854],"front":[0.8888,0.6372],"xy":[6.1875,2.31]}},"cam":{"pos":[0,-17.5,9.2],"tr":[0.5,1.29884,-0.28283],"br":[0.5,1.10247,-0.74266],"bl":[-0.5,1.10247,-0.74266],"tl":[-0.5,1.29884,-0.28283]},"cols":2,"rows":5}</script></div>
+  <div class="w">
+    <h2>Put a score on the thing you worry about most.</h2>
+    <p class="lede">Name one thing you run and the readings it already has. If PAEIS does not fit, we will say so.</p>
+    <div class="row"><a class="btn" href="contact.html">Get started <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.500 8h10.500M8.500 3.500 13 8l-4.500 4.500"/></svg></a><a class="btn line" href="try.html">Try it first</a></div>
+  </div>
+</section>
+</main>
+<footer class="dark">
+  <div class="w">
+    <div class="cols">
+      <div><a class="brand" href="index.html"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M17.900 5.170A11 11 0 1 0 26.830 14.100" stroke="currentColor" stroke-width="4.600" stroke-linecap="round"/><circle cx="24.600" cy="7.400" r="3.700" fill="#ff2f62"/></svg>PAEIS</a><p>One health score for everything you run,<br>on your own server.</p></div>
+      <div><h2>Product</h2><ul><li><a href="product.html">How it works</a></li><li><a href="try.html">Try it</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="security.html">Security</a></li></ul></div>
+      <div><h2>What you can watch</h2><ul><li><a href="watch/cold.html">Cold rooms and freezers</a></li><li><a href="watch/servers.html">Servers and IT</a></li><li><a href="watch/buildings.html">Buildings and data centres</a></li><li><a href="watch/manufacturing.html">Machines and production</a></li><li><a href="watch/energy.html">Solar, wind and batteries</a></li></ul></div>
+      <div><h2><span class="hide">More</span>&nbsp;</h2><ul><li><a href="watch/water.html">Water and wastewater</a></li><li><a href="watch/farms.html">Farms and greenhouses</a></li><li><a href="watch/fleets.html">Vehicles and equipment</a></li><li><a href="watch/labs.html">Laboratories</a></li><li><a href="watch/construction.html">Construction and modular</a></li></ul></div>
+      <div><h2>Company</h2><ul><li><a href="investors.html">Investors</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    </div>
+    <div class="end"><span>PAEIS is not a safety system. Do not use it to protect people or to stop a machine.</span><span>This site sets no cookies and loads nothing from other companies. <a href="fonts/OFL.txt">Font licence</a></span></div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,2 @@
+// Written by tools/build.mjs from src/things.mjs.
+(globalThis.PAEIS = globalThis.PAEIS || {}).things = [{"id":"farms","short":"Farms","thing":"Bay B","kind":"Tomato greenhouse bay","readings":[["humidity","Relative humidity","%",85,90,78,0.6,0,3],["air","Air temperature","°C",[17,26],[13,29],21,0.4,0,2],["root","Growing medium","°C",[18,21],[16,25],19.6,0.15,1,2],["co2","CO₂","ppm",[700,1000],[400,1500],850,22,0,1],["feed","Feed strength","mS/cm",[2.7,4],[2,4.5],3.2,0.05,1,1]],"fail":{"key":"humidity","hours":48,"cause":"A roof vent is stuck","fix":"Vent freed"}}];

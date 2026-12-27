@@ -1,0 +1,2 @@
+// Written by tools/build.mjs from src/things.mjs.
+(globalThis.PAEIS = globalThis.PAEIS || {}).things = [{"id":"fleets","short":"Fleets","thing":"Truck 14","kind":"Delivery truck","readings":[["tyre","Drive tyre pressure","psi",90,80,100,0.5,0,3],["coolant","Coolant temperature","°C",100,107,90,0.9,0,2],["oil","Oil pressure at idle","kPa",120,69,200,5,0,2],["battery","Battery, engine running","V",[13.6,14.6],[12.4,15],14.1,0.05,1,1],["def","AdBlue level","%",15,5,61,0.4,0,1]],"fail":{"key":"tyre","hours":72,"cause":"A valve stem is leaking","fix":"Valve replaced"}}];

@@ -1,0 +1,2 @@
+// Written by tools/build.mjs from src/things.mjs.
+(globalThis.PAEIS = globalThis.PAEIS || {}).things = [{"id":"energy","short":"Energy","thing":"Inverter A3","kind":"Solar inverter","readings":[["heatsink","Heat sink","°C",70,80,55,0.7,0,3],["output","Output against expected","%",90,75,97,0.9,0,3],["insulation","Insulation resistance","MΩ",2,1,10,0.4,1,2],["dc","DC voltage, of maximum","%",90,100,71,2,0,1],["air","Air at the inverter","°C",40,45,29,0.6,0,1]],"fail":{"key":"heatsink","hours":168,"cause":"A fan guard is clogged","fix":"Fan guard cleaned"}}];
