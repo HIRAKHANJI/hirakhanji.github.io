@@ -1,5 +1,5 @@
 /* Loaded only when JavaScript is off: what needs it is not shown. */
-.story,.undernote,.lab,.tabs,#pause,.wires{display:none}
+.story,.undernote,.lab,.tabs,#pause,.wires,.flow .run{display:none}
 .sum{grid-template-columns:minmax(0,1.02fr) minmax(0,1.2fr) minmax(0,.9fr)}
 .menu,.nav details[open] .menu{animation:none}
 .dark.flush{padding-top:1px}

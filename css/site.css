@@ -501,3 +501,71 @@ table.stack [data-r] td.v{text-align:left;padding-left:0;padding-right:24px}
 @media(max-width:940px){.phero.object img{transform:none}}
 /* The names of the fields: all in view where there is room, one row that fades at the side on a phone. */
 @media(min-width:681px){.tabs{flex-wrap:wrap}}
+
+/* What goes in and what comes out. The lines are drawn for six equal rows on each side. */
+.flow{display:grid;grid-template-columns:minmax(0,1fr) minmax(50px,.42fr) 210px minmax(50px,.42fr) minmax(0,1fr);margin-top:clamp(40px,5vw,72px)}
+.head+.flow{margin-top:0}
+.flow>*{grid-row:1}
+.flow>svg{width:100%;height:100%;overflow:visible}
+.flow .takes,.flow .gives{display:grid;grid-template-rows:0 1fr;padding:0;align-content:stretch;gap:0}
+.flow .side{font-size:15px;font-weight:560;font-stretch:106%;letter-spacing:-.012em;line-height:1.3;color:var(--grey);translate:0 -34px;white-space:nowrap}
+.dark .flow .side{color:var(--dim)}
+.flow ul{display:grid;grid-auto-rows:1fr;height:100%}
+.flow li{display:grid;align-content:center;min-height:72px;padding:0 20px;position:relative;line-height:1.35}
+.flow li::before{content:"";position:absolute;inset:5px 0;border-radius:14px;background:#fff;border:1px solid var(--line);z-index:0}
+.dark .flow li::before{background:var(--coal);border-color:var(--edge)}
+.flow li b,.flow li span{position:relative}
+.flow li b{font-weight:600;font-size:17px}
+.flow li span{font-size:14.5px;color:var(--grey)}
+.dark .flow li span{color:#aab3c0}
+.flow>svg path{fill:none;stroke:#c3cad4;stroke-width:1.5;vector-effect:non-scaling-stroke}
+.dark .flow>svg path{stroke:rgba(255,255,255,.17)}
+.flow>svg path.run{stroke:var(--ice-ink);stroke-width:5;stroke-linecap:round;stroke-dasharray:.1 170;animation:run 3.4s linear infinite}
+.dark .flow>svg path.run{stroke:var(--ice)}
+@keyframes run{from{stroke-dashoffset:170.1}to{stroke-dashoffset:0}}
+.flow>svg .run.n1{animation-delay:-1.9s}.flow>svg .run.n2{animation-delay:-.8s}.flow>svg .run.n3{animation-delay:-2.7s}.flow>svg .run.n4{animation-delay:-1.3s}.flow>svg .run.n5{animation-delay:-.3s}
+.flow.still .run{animation-play-state:paused!important}
+.hold{display:block;margin:18px auto 0;background:none;border:0;padding:8px;color:var(--grey);font-size:13.5px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.dark .hold{color:var(--dim)}
+.flow .core{position:relative;align-self:center;aspect-ratio:1;display:grid;place-items:center;text-align:center}
+.flow .core svg{position:absolute;inset:0;width:100%;height:100%}
+.flow .core p{line-height:1.3;font-size:15px;color:var(--grey)}
+.dark .flow .core p{color:#aab3c0}
+.flow .core b{display:block;font-size:25px;font-weight:680;font-stretch:125%;letter-spacing:.04em;color:var(--ink)}
+.dark .flow .core b{color:#fff}
+@media(min-width:941px) and (max-width:1180px){.flow li{min-height:88px}.flow li b{font-size:16px}}
+.head:has(+.flow){margin-bottom:clamp(72px,8vw,108px)}
+.phero .lede+.flow{margin-top:clamp(84px,8vw,120px)}
+table.fit th[scope=row]{width:34%;padding-right:28px}
+table.fit td:last-child{width:96px;padding-right:0}
+table.fit .group th{padding-top:40px;font-size:20px;font-stretch:106%;border-color:#aeb6c1}
+table.fit tbody:first-of-type .group th{padding-top:18px}
+table.fit .soon,.yes,.none{margin:0}
+.yes,.none{display:inline-block;font-size:12.5px;font-weight:600;border-radius:6px;padding:2px 8px}
+.yes{background:var(--ink);color:#fff}
+.none{background:#e8ebf0;color:#3b4350}
+.sizes{grid-template-columns:repeat(3,minmax(0,1fr))}
+.sizes .plan:first-child{background:#fff;color:inherit}
+.sizes .plan:first-child p{color:var(--grey)}
+.sizes .plan:first-child .fig,.sizes .plan .fig{color:var(--ink)}
+.sizes .plan ul{margin-bottom:0}
+@media(min-width:941px){.plans.sizes{grid-template-columns:repeat(3,minmax(0,1fr))}.sizes .plan:first-child{grid-column:auto}.sizes .plan:nth-child(2){border-left:1px solid var(--line)}}
+@media(min-width:941px) and (max-width:1010px){.nav a,.nav summary{padding-inline:9px;font-size:15px;white-space:nowrap}}
+.sizes .plan:first-child li::before{border-color:var(--ice-ink)}
+@media(max-width:940px){
+  .flow{grid-template-columns:minmax(0,1fr);gap:0;margin-top:40px!important}
+  .head:has(+.flow){margin-bottom:0}
+  .flow>*{grid-row:auto}
+  .flow>svg,.hold{display:none}
+  .flow .takes,.flow .gives{grid-template-rows:auto auto}
+  .flow .side{translate:none;margin-bottom:8px;text-align:left}
+  .flow ul{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:10px;height:auto}
+  .flow li{padding:12px 16px}
+  .flow .core{width:180px;margin:44px auto;isolation:isolate}
+  .flow .core::before{content:"";position:absolute;left:50%;top:-34px;bottom:-34px;width:2px;translate:-50% 0;background:linear-gradient(var(--ice-ink) 26px,transparent 0 calc(100% - 26px),var(--ice-ink) 0)}
+  .plans.sizes{grid-template-columns:minmax(0,1fr)}
+  .sizes .plan+.plan{border-left:0;border-top:1px solid var(--line)}
+}
+@media(prefers-reduced-motion:reduce){.hold,.flow .run{display:none}}
+@media(max-width:680px){.flow ul{grid-template-columns:minmax(0,1fr)}.flow li{min-height:64px}table.fit th[scope=row]{width:auto}table.fit .group{border-bottom-color:#aeb6c1}table.fit td:last-child{width:auto}}
+@media print{.top,.hold,.flow .run,.ask,.band,.skip{display:none}.flow>svg path{stroke:#999!important}.dark{background:#fff;color:#000}.dark h1,.dark h2,.dark h3,.dark p,.dark b,.dark li span{color:#000!important}.dark .flow li::before{background:#fff;border-color:#999}.phero,.sec{padding-block:20px}}

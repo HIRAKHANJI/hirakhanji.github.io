@@ -24,6 +24,13 @@
     o.observe(el);
   };
 
+  // The dots on the lines of the connections picture can be stopped.
+  for (const flow of $$(".flow")) {
+    const b = Object.assign(document.createElement("button"), { type: "button", className: "hold", textContent: "Pause the animation" });
+    b.addEventListener("click", () => (b.textContent = flow.classList.toggle("still") ? "Play the animation" : "Pause the animation"));
+    flow.after(b);
+  }
+
   // A row of buttons that is wider than the screen fades out on the side where more of it is.
   for (const row of $$(".tabs")) {
     const side = (name, more) => row.style.setProperty(name, more ? "56px" : "0px");
