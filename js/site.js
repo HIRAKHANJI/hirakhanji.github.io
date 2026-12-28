@@ -24,6 +24,13 @@
     o.observe(el);
   };
 
+  // A row of buttons that is wider than the screen fades out on the side where more of it is.
+  for (const row of $$(".tabs")) {
+    const side = (name, more) => row.style.setProperty(name, more ? "56px" : "0px");
+    const fade = () => { side("--l", row.scrollLeft > 8); side("--r", row.scrollWidth - row.clientWidth - row.scrollLeft > 8); };
+    row.addEventListener("scroll", fade, { passive: true }); new ResizeObserver(fade).observe(row);
+  }
+
   const top = $(".top"), nav = $("#nav"), burger = $(".burger"), menu = $(".nav details");
   let opened = 0;
   const stuck = () => { top.classList.toggle("stuck", scrollY > 8); if (menu.open && innerWidth > 940 && Math.abs(scrollY - opened) > 160) menu.open = false; };

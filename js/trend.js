@@ -64,6 +64,25 @@
     return { xs, ys, span, slope, se, intercept };
   }
 
+  // Do two flat levels explain this better than wear does, from the start or from later on?
+  function isAStep(xs, ys) {
+    const off = (part) => {
+      const mean = sum(part) / part.length;
+      return sum(part.map((y) => (y - mean) ** 2));
+    };
+    const n = xs.length;
+    let step = Infinity;
+    // The change may fall inside one bucket, so that one may lie between the two levels.
+    for (let k = 2; k < n - 2; k++) step = Math.min(step, off(ys.slice(0, k)) + off(ys.slice(k + 1)));
+    let wear = Infinity;
+    for (let k = 0; k < n - 3; k++) { // flat until k, then a straight line
+      const bent = xs.map((x) => Math.max(0, x - xs[k]));
+      const [slope, intercept] = regression(bent, ys);
+      wear = Math.min(wear, sum(ys.map((y, i) => (y - (slope * bent[i] + intercept)) ** 2)));
+    }
+    return step < wear;
+  }
+
   function solidDrift(ts, vs) {
     const f = fitWindow(ts, vs);
     if (f === null) return null;
@@ -71,6 +90,7 @@
     const half = Math.floor(f.xs.length / 2);
     const recent = slopeWithError(f.xs.slice(half), f.ys.slice(half))[0];
     if (recent * f.slope <= 0 || Math.abs(recent) < MIN_RECENT_SHARE * Math.abs(f.slope)) return null;
+    if (isAStep(f.xs, f.ys)) return null;
     return { slope: f.slope, slopeSe: f.se, level: f.slope * f.span + f.intercept, spanSeconds: f.span };
   }
 

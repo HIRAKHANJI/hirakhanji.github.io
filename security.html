@@ -72,7 +72,7 @@
     <li data-claim="ai-local">The optional assistant runs on your own hardware through Ollama. Its web search is off unless whoever installs PAEIS turns it on; then it sends search words to DuckDuckGo.</li></ul></div></div>
   <div><h2>Accounts</h2><div><ul class="dots">
     <li data-claim="invites">People join by invitation. An owner chooses whether each person is an owner, a member or a viewer.</li>
-    <li data-claim="passwords">Passwords are stored as bcrypt hashes, and the 10,000 most used passwords are refused. After five wrong passwords an account pauses. A person stays signed in for up to 7 days after last using PAEIS and at most 30 days after signing in, or until they sign out.</li>
+    <li data-claim="passwords">Passwords are stored scrambled (bcrypt), so nobody can read them back, and the 10,000 most used passwords are refused. After five wrong passwords an account pauses. A person stays signed in for up to 7 days after last using PAEIS and at most 30 days after signing in, or until they sign out.</li>
     <li data-claim="audit">Sign-ins, invitations, role changes and other changes are recorded. Owners can read the record.</li>
     <li data-claim="two-step">Two-step sign-in with an authenticator app is there for everyone. Owners must set it up within 7 days of being asked.</li>
     <li>There is no single sign-on yet.</li></ul></div></div>

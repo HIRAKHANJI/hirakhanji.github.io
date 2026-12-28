@@ -118,7 +118,7 @@ h3{font-weight:600;font-stretch:106%;font-size:20px;line-height:1.3;letter-spaci
 .herofoot button:hover{color:#fff}
 
 /* numbers in, one score out */
-.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1*var(--gut));padding-inline:var(--gut);scroll-snap-type:x proximity}
+.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1*var(--gut));padding-inline:var(--gut);scroll-snap-type:x proximity;-webkit-mask:linear-gradient(90deg,transparent,#000 var(--l,0px),#000 calc(100% - var(--r,0px)),transparent);mask:linear-gradient(90deg,transparent,#000 var(--l,0px),#000 calc(100% - var(--r,0px)),transparent)}
 .tabs::-webkit-scrollbar{display:none}
 .tabs button{flex:none;position:relative;overflow:hidden;border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 18px;min-height:44px;font-weight:560;font-size:15.5px;cursor:pointer;scroll-snap-align:center;transition:background .2s,color .2s,border-color .2s}
 .tabs button:hover{border-color:#9aa3b2}
@@ -293,7 +293,7 @@ table.cmp td,table.cmp th{padding:16px 18px}
 .readout strong{display:block;color:#fff;font-weight:600;font-size:15px}
 
 /* try it */
-.lab{display:grid;grid-template-columns:minmax(0,1.24fr) minmax(0,1fr);grid-template-rows:minmax(360px,1fr) auto;gap:0;border-radius:24px;overflow:clip;scroll-margin-top:84px;border:1px solid var(--edge);background:var(--coal)}
+.lab{display:grid;grid-template-columns:minmax(0,1.24fr) minmax(0,1fr);grid-template-rows:minmax(340px,1fr) auto;gap:0;border-radius:24px;overflow:clip;scroll-margin-top:-6px;border:1px solid var(--edge);background:var(--coal)}
 .lab .see{position:relative;background:#050609;grid-area:1/1}
 .lab .relit{position:absolute;inset:0 26% 0 0;background:none;-webkit-mask:linear-gradient(90deg,#000 74%,transparent);mask:linear-gradient(90deg,#000 74%,transparent)}
 .lab .relit .hot{opacity:var(--hot,0)}
@@ -387,8 +387,8 @@ footer .end{margin-top:52px;padding-top:22px;border-top:1px solid var(--edge);di
   .stagewrap{margin:-46px 0 -20vw}
   .ask .relit{width:860px;bottom:-14px}.ask .w{padding-bottom:300px}
   .now span{font-size:13px}
-  .tag{font-size:12px}.tag b{padding:4px 8px}.tag span{display:none}
-  .say{width:min(330px,calc(100vw - 32px))}
+  .tag{font-size:13px}.tag b{flex-direction:column;align-items:center;gap:0;padding:4px 9px 5px;border-radius:11px;line-height:1.2}.tag span{font-size:11px;color:#d5dbe4}
+  .say{width:min(256px,calc(100vw - 32px));padding:9px 12px;border-radius:12px;font-size:13px;line-height:1.35}.say u{font-size:30px}.say .meter,.say small{display:none}
   .herofoot{padding-block:0 14px}.tag[data-id=cold]{margin-left:0}
   .sum{grid-template-columns:minmax(0,1fr);border-radius:20px}
   .sum .pic{height:310px}.bands{font-size:13px}.bands b{display:block;white-space:nowrap;margin:0;font-size:12px}.bands span{padding-left:7px}
@@ -413,7 +413,7 @@ footer .end{margin-top:52px;padding-top:22px;border-top:1px solid var(--edge);di
   .thing h3{font-size:16.5px}.thing p{font-size:13px}
   .thing.any{padding:22px 20px}
   .figs,.plans{grid-template-columns:minmax(0,1fr)}.plan{border-left:0;border-top:1px solid var(--line)}.plan:first-child{border-top:0}
-  .shot .crop,.shot.wide .crop{aspect-ratio:4/3}.shot.flat .crop{aspect-ratio:2/1;margin:0 0 0 20px}.shot.wide.whole .crop{aspect-ratio:auto;margin:0 0 20px 20px;overflow-x:auto}.shot.whole .crop img{max-width:none;width:720px}.chap.full .txt{grid-template-columns:minmax(0,1fr)}.chap .window:has(img){overflow:auto}.chap .window img{min-width:640px}.chap .window video{min-width:0}.shot figcaption{padding:22px 20px 16px}.shot .crop{margin-left:20px}
+  .shot .crop,.shot.wide .crop{aspect-ratio:4/3}.shot.flat .crop{aspect-ratio:2/1;margin:0 0 0 20px}.shot.wide.whole .crop{aspect-ratio:auto;margin:0 0 20px 20px;overflow-x:auto}.shot.whole .crop img{max-width:none;width:720px}.chap.full .txt{grid-template-columns:minmax(0,1fr)}.shot figcaption{padding:22px 20px 16px}.shot .crop{margin-left:20px}
   .lab .see{top:62px}.lab{scroll-margin-top:-18px}.lab .see .readout{left:14px;top:14px;grid-template-columns:auto;padding:12px 14px;max-width:46%}.lab .readout b{font-size:58px}.lab .turn .row,.lab .sumline,.lab .plotbox,.lab .msgs,.lab .dials{padding-inline:18px}.lab .turn .btn{flex:1 1 auto;padding-inline:14px}
   .stack thead{display:none}.stack tr{display:grid;padding-block:14px;border-bottom:1px solid var(--line)}.dark .stack tr{border-color:var(--edge)}
   .stack td,.stack th{border:0;padding:3px 0!important;text-align:left!important;white-space:normal!important}
@@ -474,7 +474,11 @@ table.stack [data-r] td,table.stack [data-r] th{vertical-align:middle}
 .phero.tight .lede{max-width:46em;font-size:clamp(17px,1.35vw,20px)}
 .window img,.window video{display:block;width:100%;height:auto}
 .dark.sec,.coal,.dark.flush{overflow:clip}
-@media(max-width:680px){.window:has(img[src*="app-"]){overflow:auto}.window img[src*="app-"]{min-width:680px}}
+.window .tall{display:none}
+@media(max-width:680px){.window .wide{display:none}.window .tall{display:block}}
+.filmbar{display:flex;gap:22px;margin-top:12px}
+.filmbar button{background:none;border:0;padding:8px 0;color:var(--dim);font-size:14.5px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.filmbar button:hover{color:#fff}
 /* The menu on a phone: small pictures beside the names, so all ten fit without much scrolling. */
 @media(max-width:680px){.menu ul{grid-template-columns:1fr;gap:0;padding-block:6px 12px}.menu a{grid-template-columns:76px 1fr;align-items:center;gap:14px;padding:7px 0!important;font-size:16px}.menu a span{padding:0}.menu img{aspect-ratio:4/3;border-radius:8px}}
 table.stack [data-r] td.v{text-align:left;padding-left:0;padding-right:24px}
@@ -487,13 +491,13 @@ table.stack [data-r] td.v{text-align:left;padding-left:0;padding-right:24px}
 @media(min-width:681px) and (max-width:1100px){.tag{font-size:12px}.tag b{padding:4px 9px;gap:6px}}
 @media(max-width:1100px) and (min-width:941px){.beat p{font-size:13.5px}.beats{gap:16px}}
 @media(max-width:940px) and (min-width:681px){.beats{gap:14px}.beat p{display:none}}
-/* Pictures of the app are shown whole on a computer. On a phone they keep a readable size and slide sideways. */
-.swipe{display:none}
+/* Pictures of the app are shown whole. A phone gets its own, taken from the app on a phone. */
 @media(min-width:941px){.shots{grid-template-columns:repeat(20,minmax(0,1fr))}.shot{grid-column:span 11}.shot~.shot~.shot~.shot{grid-column:span 9}.shot.wide{grid-column:1/-1!important}}
 @media(min-width:681px){.shot:not(.whole):not(.flat) .crop{aspect-ratio:auto;margin:0 28px 28px;border:0;border-radius:12px;background:none;align-self:start}.shot:not(.whole):not(.flat) .crop img{height:auto}}
-@media(max-width:680px){.swipe{display:inline}
-  .shot .crop,.shot.flat .crop{aspect-ratio:auto;margin:0 0 20px 20px;border:0;border-radius:12px 0 0 12px;background:none;overflow-x:auto}
-  .shot .crop img,.shot.flat .crop img{max-width:none;width:620px;height:auto}.shot.flat .crop img{width:720px}
-  .shot.whole .crop{margin-inline:20px 0}}
+@media(max-width:680px){
+  .shot .crop,.shot.flat .crop,.shot.wide.whole .crop{aspect-ratio:auto;margin:0 20px 20px;border:0;border-radius:12px;background:none;overflow:hidden}
+  .shot .crop img,.shot.flat .crop img,.shot.whole .crop img{width:100%;height:auto}}
 .phero.object{overflow-x:clip}
 @media(max-width:940px){.phero.object img{transform:none}}
+/* The names of the fields: all in view where there is room, one row that fades at the side on a phone. */
+@media(min-width:681px){.tabs{flex-wrap:wrap}}

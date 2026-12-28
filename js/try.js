@@ -58,9 +58,9 @@
   const when = (h) => `on day ${Math.floor(h / 24) + 1}`;
   function wear() {
     const r = failing(), f = P.failure(cur.r, cur.fail, 5 + Math.floor(Math.random() * 40));
-    run = { f, t: 0, said: 0 }; quiet("Running. Nothing to say yet."); go.textContent = "Stop";
+    run = { f, t: 0, said: 0, read: 0 }; quiet("Running. Nothing to say yet."); go.textContent = "Stop";
     if (P.still) { const i = f.vs.length - 1; vals = { ...vals, ...f.others[i], [r.key]: f.vs[i] }; for (const m of story(f, r)) say(m[1], m[2]); paint(); chart(f, i); run = null; go.textContent = AGAIN; }
-    else if (innerWidth <= 940) lab.scrollIntoView({ behavior: "smooth", block: "start" });
+    else if (innerWidth <= 940 || lab.getBoundingClientRect().bottom > innerHeight) lab.scrollIntoView({ behavior: "smooth", block: "start" });
   }
   const story = (f, r) => [f.drift && [f.drift.t, `${cur.thing}: ${r.label.toLowerCase()} is drifting`, `Seen ${when(f.drift.t)}. Limit in about ${Math.round(f.drift.eta)} h at the current pace, often sooner.`],
     f.near && [f.near.t + 0.01, `Message: ${cur.thing} may be heading for a limit`, `Sent ${when(f.near.t)}, with about ${Math.round(f.near.eta)} h to go.`],
@@ -92,11 +92,13 @@
   pick(Math.max(0, T.findIndex((t) => `#${t.id}` === location.hash)));
   P.loop(lab, (t, dt) => {
     if (run) {
-      // Nothing happens for the first days, so they pass quicker.
-      run.t += ((dt * run.f.end) / 24) * (run.f.score[Math.floor(run.t / run.f.step)] > 97 && run.t < run.f.stop ? 6 : 1); const i = Math.min(run.f.vs.length - 1, Math.floor(run.t / run.f.step)), r = failing();
+      // Nothing happens for the first days, so they pass quicker. After a message time nearly stands still: long enough to read it.
+      run.read = Math.max(0, run.read - dt);
+      run.t += ((dt * run.f.end) / 24) * (run.read ? 0.1 : run.f.score[Math.floor(run.t / run.f.step)] > 97 && run.t < run.f.stop ? 6 : 1); const i = Math.min(run.f.vs.length - 1, Math.floor(run.t / run.f.step)), r = failing();
       Object.assign(vals, run.f.others[i], { [r.key]: run.f.vs[i] }); paint(); chart(run.f, i);
-      for (const [at, a, b] of story(run.f, r).slice(run.said)) if (run.t >= at) { say(a, b); run.said++; }
-      if (i >= run.f.vs.length - 1) { run = null; go.textContent = AGAIN; }
+      const next = story(run.f, r)[run.said];
+      if (next && !run.read && run.t >= next[0]) { say(next[1], next[2]); run.said++; run.read = 3.2; }
+      if (i >= run.f.vs.length - 1 && !run.read) { run = null; go.textContent = AGAIN; }
     }
     if (pic?.gl) pic.tick();
   });

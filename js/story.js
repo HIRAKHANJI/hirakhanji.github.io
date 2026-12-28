@@ -25,7 +25,7 @@
     }
     const lim = el("line", { x1: X(0), x2: X(S.end), y1: Y(S.limit), y2: Y(S.limit), stroke: "#ff2f62", "stroke-width": 1.5, "stroke-dasharray": "2 7", "stroke-linecap": "round" });
     const lt = el("text", { x: X(0), y: Y(S.limit) - 10, fill: "#ff8daa", "font-size": 14 }); lt.textContent = `Limit ${S.limit}\u00a0°C`;
-    const lead = el("text", { x: X(0), y: Y(S.from) + 34, fill: "#b4bdca", "font-size": 14 }); lead.textContent = "Compressor discharge, °C";
+    const lead = el("text", { x: X(0), y: Y(S.from) + 34, fill: "#b4bdca", "font-size": 14 }); lead.textContent = "Compressor temperature, °C";
     const pts = S.vs.map((v, i) => [X(i * S.step), Y(v)]);
     const d = "M" + pts.map((p) => p.map((n) => n.toFixed(1)).join(" ")).join("L");
     const cut = el("rect", { x: 0, y: 0, width: 0, height: H });
