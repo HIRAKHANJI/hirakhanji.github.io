@@ -2,7 +2,7 @@
 (function (root) {
   root.PAEIS = root.PAEIS || {};
   root.PAEIS.config = {
-    contactEmail: "", // where "Get started" goes
+    contactEmail: "hello@paeis.com", // where "Get started" goes
     contactPhone: "", // optional
     founderName: "",
     founderBio: "", // two or three plain sentences
